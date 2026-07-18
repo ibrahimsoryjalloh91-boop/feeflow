@@ -1,0 +1,24 @@
+{
+  "expo": {
+    "name": "feeflow",
+    "slug": "feeflow",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#1B3A4B"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": false
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#1B3A4B"
+      }
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
